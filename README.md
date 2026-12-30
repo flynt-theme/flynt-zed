@@ -2,9 +2,11 @@
 
 Warm tones. Zero visual noise. - [Flynt](https://flynt-theme.github.io/flynt) for [Zed](https://zed.dev).
 
+![Flynt light and dark](assets/screenshot.png)
+
 ## Install
 
-> Pending approval in the Zed extension marketplace.
+Open **Extensions** in Zed (`zed: extensions`), search for **Flynt**, and click **Install**.
 
 ### Manual
 
